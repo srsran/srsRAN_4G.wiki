@@ -1,5 +1,3 @@
-## Licensing and contributions
-
 ### 1. What is a Copyright License Agreement (CLA) and why do I need one?
 
 A Copyright License Agreement is a legal document in which you state you are entitled to contribute the code/documentation/translation to the project you’re contributing to and are willing to have it used in distributions and derivative works. This means that should there be any kind of legal issue in the future as to the origins and ownership of any particular piece of code, then that project has the necessary forms on file from the contributor(s) saying they were permitted to make this contribution.
