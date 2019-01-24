@@ -1,4 +1,2 @@
-## Git maintenance
-
-Branches are:
-* _master_  - The latest stable release.
+* [srsLTE Licensing and Contributions](Licensing-and-contributions)
+* [srsLTE References](References)
