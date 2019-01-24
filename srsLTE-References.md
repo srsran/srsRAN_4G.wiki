@@ -124,7 +124,5 @@ The srsLTE software suite is widely used by the wireless R&D community. The foll
 * [121]	Nicola Bui and Joerg Widmer. Owl: A reliable online watcher for lte control channel measurements. In Proceedings of the 5th Workshop on All Things Cellular: Operations, Applications and Challenges, pages 25--30. ACM, 2016. 
 * [122]	Firdose Saeik and Rute C Sofia. Challenges on the validation of d2d communications: Availability of open-source tools. Technical report, COPELABS/ULHT, 2016. 
 * [123]	Vuk Marojevic, Deven Chheda, Raghunandan Rao, Randall Nealy, Carl Dietrich, Jeffrey H Reed, and Jerry Park. Lte-enhanced cognitive radio network testbed (lte-cornet). Technical report, Virginia Polytechnic Institute and State University Blacksburg United States, 2016. 
-* [124]	Chunli Liang, Bo Dai, Bin Yu, Yang Weiwei, and Yuqiang Zhang. Method and device for data transmission, September 22 2015. US Patent 9,143,297. 
-* [125]	Yuuki Nakasato. Base station and communication method, March 31 2015. US Patent 8,996,023. 
-* [126]	Gerard Romero Lorenzo. Implementació d’una estació base lte (down-link). B.S. thesis, Universitat Politècnica de Catalunya, 2015. 
-* [127]	Altaf Shaik, Ravishankar Borgaonkar, N Asokan, Valtteri Niemi, and Jean-Pierre Seifert. Practical attacks against privacy and availability in 4g/lte mobile communication systems. arXiv preprint arXiv:1510.07563, 2015. 
+* [124]	Gerard Romero Lorenzo. Implementació d’una estació base lte (down-link). B.S. thesis, Universitat Politècnica de Catalunya, 2015. 
+* [125]	Altaf Shaik, Ravishankar Borgaonkar, N Asokan, Valtteri Niemi, and Jean-Pierre Seifert. Practical attacks against privacy and availability in 4g/lte mobile communication systems. arXiv preprint arXiv:1510.07563, 2015. 
