@@ -1,4 +1,6 @@
-The srsLTE software suite is widely used by the wireless R&D community. The following are a selection of publications which reference srsLTE:
+The srsLTE software suite is widely used by the wireless R&D community. A selection of publications which reference srsLTE can be found below. 
+
+The srsLTE software suite is also used extensively for wireless security research. The GSMA [Mobile Security Research Hall of Fame](https://www.gsma.com/aboutus/workinggroups/working-groups/fraud-security-group/mobile-security-research-hall-fame) lists a number of Critical Vulnerability Disclosures which have been made by srsLTE users listed below.
 
 
 * [[ 1 ]](https://relentless-warrior.github.io/files/paging-ndss19-preprint.pdf)	Syed Rafiul Hussain, Mitziu Echeverria, Omar Chowdhury, Ninghui Li, and Elisa Bertino. Privacy attacks to the 4g and 5g cellular paging protocols using side channel information. 2019. 
