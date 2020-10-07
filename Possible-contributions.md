@@ -44,6 +44,7 @@ tools such as LGTM and Coverity provide very good indication for potential issue
 
 ### Features and performance enhancements:
 
+* Fix compilation and test device support for UHD 4.0
 * Refactor MAC PCAP writing in low-priority background thread
 * Radio HW simulator for ZMQ to simulate impairments such as SFO, CFO, amplifier non-linearities, etc.
 
