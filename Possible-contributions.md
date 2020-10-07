@@ -1,5 +1,3 @@
-# Possible Contributions
-
 Interested in contributing to srsLTE but don't know where to start? 
 This page lists key areas of interest and potential topics for contributions.
 
