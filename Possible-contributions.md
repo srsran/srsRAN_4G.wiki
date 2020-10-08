@@ -53,7 +53,7 @@ tools such as LGTM and Coverity provide very good indication for potential issue
 
 * Fix outstanding code issue identified by:
     * [LGTM](https://lgtm.com/projects/g/srsLTE/srsLTE/ci/), for srsLTE 20.10, we use [PR #559](https://lgtm.com/projects/g/srsLTE/srsLTE/rev/pr-47e07c42d830892f491bddd485c54895cf3e0659) to track LGTM code review
-    * [Coverity](https://scan.coverity.com/projects/srslte)
+    * [Coverity](https://scan.coverity.com/projects/srslte) (for which a registraion is needed), for srsLTE 20.10, we use [this](https://scan.coverity.com/projects/srslte-srslte) project repo for code review
 
 ### CI/CD integration
 
