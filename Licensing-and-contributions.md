@@ -9,7 +9,7 @@ The agreements used by the srsRAN project are standard documents provided by Pro
 
 ### 2. How do I complete and submit the CLA?
 
-The srsRAN CLA for Individual contributions can be found [here](https://docs.srsran.com/en/latest/_downloads/eb2c37e14b854ac257bee96d34261e08/SRS-CLA-Individual.pdf). The srsRAN CLA for Entity contributions can be found [here](https://docs.srsran.com/en/latest/_downloads/e380163da935c004303caf6b7994ddc2/SRS-CLA-Entity.pdf). Download the appropriate CLA, then print, sign and scan the document before sending by email to licensing@softwareradiosystems.com. 
+The srsRAN CLA for Individual contributions can be found [here](https://docs.srsran.com/projects/4g/en/latest/_downloads/eb2c37e14b854ac257bee96d34261e08/SRS-CLA-Individual.pdf). The srsRAN CLA for Entity contributions can be found [here](https://docs.srsran.com/projects/4g/en/latest/_downloads/e380163da935c004303caf6b7994ddc2/SRS-CLA-Entity.pdf). Download the appropriate CLA, then print, sign and scan the document before sending by email to licensing@softwareradiosystems.com. 
 
 
 ### 3. How will my contributions to srsRAN be used?
